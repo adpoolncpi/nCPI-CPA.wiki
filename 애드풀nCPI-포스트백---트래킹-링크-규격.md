@@ -1,6 +1,6 @@
 # 포스트백 메크로 (Postback Macro)
 ## 메크로 값 (List of Macro)
-
+.
 * Adv_sub1 - Adv_sub5 -> 트래킹 솔루션에서 받는 커스텀 메크로 (Custom Macro of App Analytics Tool's Data)
 * aff_sub 귀사에 클릭 아이디 (your clickid macro to be passed on) - **> MANDATORY**
 * aff_sub2-aff_sub5 귀사에 커스텀 메크로 (your custom parameter)
